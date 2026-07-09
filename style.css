@@ -1,0 +1,82 @@
+body{
+    position: relative;
+}
+img{
+    position: absolute;
+}
+
+.butterfly{
+    position: absolute;
+}
+#b0{
+    position: absolute;
+    left:0px;
+    top:0px;
+}
+#b1{
+    position: absolute;
+    left:0px;
+    top:0px;
+}
+#bt0{
+    position: absolute;
+    left:300px;
+    top:60px;
+    width: 100px;  
+}
+#bt1{
+    position: absolute;
+    left:500px;
+    top:400px;
+    width: 100px;
+}
+#bt2{
+    position: absolute;
+    left:100px;
+    top:300px;
+    width: 100px;
+}
+#message{
+    position: absolute;
+    left: 20px;
+    top: 30px;
+    width: 500px;
+    height: 100px;
+    background-color: rgba(255,255,255,0.5);
+    color: red;
+    font-size: 23px;
+    padding:15px;
+}
+.foo{
+    width:50px;
+}
+#f0{
+    left:400px;
+    top:260px;
+}
+#f1{
+    left:500px;
+    top:260px;
+}
+#f2{
+    left:600px;
+    top:260px;
+}
+#f3{
+    left:700px;
+    top:260px;
+}
+#f4{
+    left:800px;
+    top:260px;
+}
+#message {
+    pointer-events: none;
+}
+#b1 {
+    pointer-events: none;
+}
+.butterfly,
+.foo {
+    transition: all 0.5s ease;
+}
